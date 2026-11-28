@@ -4493,6 +4493,10 @@
   "remoteok:abbvie": {
    "reason": "US headquarters (Wikidata)",
    "at": "2026-11-28T08:08:49.726Z"
+  },
+  "weworkremotely:travoom": {
+   "reason": "US headquarters (We Work Remotely)",
+   "at": "2026-11-28T20:54:02.656Z"
   }
  },
  "wikidata": {
@@ -11695,16 +11699,26 @@
    "at": "2026-11-28T14:52:02.962Z",
    "id": null,
    "us": false
+  },
+  "SaaStorm": {
+   "at": "2026-11-28T20:54:02.656Z",
+   "id": null,
+   "us": false
+  },
+  "iara.": {
+   "at": "2026-11-28T20:54:02.656Z",
+   "id": null,
+   "us": false
   }
  },
  "othersAt": {
   "remotive": "2026-11-28T17:53:23.803Z",
-  "remoteok": "2026-11-28T17:53:23.803Z",
-  "workingnomads": "2026-11-28T17:53:23.803Z",
-  "weworkremotely": "2026-11-28T17:53:23.803Z",
-  "nodesk": "2026-11-28T17:53:23.803Z",
+  "remoteok": "2026-11-28T20:54:02.656Z",
+  "workingnomads": "2026-11-28T20:54:02.656Z",
+  "weworkremotely": "2026-11-28T20:54:02.656Z",
+  "nodesk": "2026-11-28T20:54:02.656Z",
   "jobfound": "2026-10-31T12:51:16.268Z"
  },
- "jobicyAt": "2026-11-28T17:53:23.803Z",
- "arbeitnowAt": "2026-11-28T17:53:23.803Z"
+ "jobicyAt": "2026-11-28T20:54:02.656Z",
+ "arbeitnowAt": "2026-11-28T20:54:02.656Z"
 }

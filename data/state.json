@@ -7139,6 +7139,10 @@
   "remoteok:abbvie": {
    "reason": "US headquarters (Wikidata)",
    "at": "2026-11-28T08:08:30.378Z"
+  },
+  "weworkremotely:travoom": {
+   "reason": "US headquarters (We Work Remotely)",
+   "at": "2026-11-28T20:52:41.013Z"
   }
  },
  "wikidata": {
@@ -16151,15 +16155,25 @@
    "at": "2026-11-28T14:51:39.213Z",
    "id": null,
    "us": false
+  },
+  "SaaStorm": {
+   "at": "2026-11-28T20:52:41.013Z",
+   "id": null,
+   "us": false
+  },
+  "iara.": {
+   "at": "2026-11-28T20:52:41.013Z",
+   "id": null,
+   "us": false
   }
  },
  "othersAt": {
   "remotive": "2026-11-28T17:52:40.829Z",
-  "remoteok": "2026-11-28T17:52:40.829Z",
-  "workingnomads": "2026-11-28T17:52:40.829Z",
-  "weworkremotely": "2026-11-28T17:52:40.829Z",
-  "nodesk": "2026-11-28T17:52:40.829Z",
-  "himalayas": "2026-11-28T18:52:36.405Z",
+  "remoteok": "2026-11-28T20:52:41.013Z",
+  "workingnomads": "2026-11-28T20:52:41.013Z",
+  "weworkremotely": "2026-11-28T20:52:41.013Z",
+  "nodesk": "2026-11-28T20:52:41.013Z",
+  "himalayas": "2026-11-28T20:52:41.013Z",
   "jobfound": "2026-10-31T12:50:19.025Z"
  },
  "badEmails": {},
@@ -16211,8 +16225,8 @@
   }
  },
  "zb": {},
- "jobicyAt": "2026-11-28T17:52:40.829Z",
- "arbeitnowAt": "2026-11-28T17:52:40.829Z",
+ "jobicyAt": "2026-11-28T20:52:41.013Z",
+ "arbeitnowAt": "2026-11-28T20:52:41.013Z",
  "discovery": {
   "page": 29,
   "totalPages": 29,
