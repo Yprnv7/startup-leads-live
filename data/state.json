@@ -16141,14 +16141,24 @@
    "at": "2026-11-28T11:46:29.541Z",
    "id": null,
    "us": false
+  },
+  "Aquablu B.V": {
+   "at": "2026-11-28T14:51:39.213Z",
+   "id": null,
+   "us": false
+  },
+  "Minio": {
+   "at": "2026-11-28T14:51:39.213Z",
+   "id": null,
+   "us": false
   }
  },
  "othersAt": {
   "remotive": "2026-11-28T11:46:29.541Z",
-  "remoteok": "2026-11-28T11:46:29.541Z",
-  "workingnomads": "2026-11-28T11:46:29.541Z",
-  "weworkremotely": "2026-11-28T11:46:29.541Z",
-  "nodesk": "2026-11-28T11:46:29.541Z",
+  "remoteok": "2026-11-28T14:51:39.213Z",
+  "workingnomads": "2026-11-28T14:51:39.213Z",
+  "weworkremotely": "2026-11-28T14:51:39.213Z",
+  "nodesk": "2026-11-28T14:51:39.213Z",
   "himalayas": "2026-11-28T14:34:21.947Z",
   "jobfound": "2026-10-31T12:50:19.025Z"
  },
@@ -16201,8 +16211,8 @@
   }
  },
  "zb": {},
- "jobicyAt": "2026-11-28T11:46:29.541Z",
- "arbeitnowAt": "2026-11-28T11:46:29.541Z",
+ "jobicyAt": "2026-11-28T14:51:39.213Z",
+ "arbeitnowAt": "2026-11-28T14:51:39.213Z",
  "discovery": {
   "page": 29,
   "totalPages": 29,
