@@ -7143,6 +7143,18 @@
   "remoteok:trm-labs": {
    "reason": "US headquarters (We Work Remotely)",
    "at": "2026-11-29T01:14:50.035Z"
+  },
+  "remoteok:paxos": {
+   "reason": "US headquarters (Wikidata)",
+   "at": "2026-11-29T04:15:00.271Z"
+  },
+  "nodesk:intuitive": {
+   "reason": "US headquarters (Wikidata)",
+   "at": "2026-11-29T04:15:00.271Z"
+  },
+  "nodesk:abbvie": {
+   "reason": "US headquarters (Wikidata)",
+   "at": "2026-11-29T04:15:00.271Z"
   }
  },
  "wikidata": {
@@ -16170,14 +16182,24 @@
    "at": "2026-11-29T01:14:50.035Z",
    "id": null,
    "us": false
+  },
+  "Adhoq": {
+   "at": "2026-11-29T04:15:00.271Z",
+   "id": null,
+   "us": false
+  },
+  "Travoom": {
+   "at": "2026-11-29T04:15:00.271Z",
+   "id": null,
+   "us": false
   }
  },
  "othersAt": {
   "remotive": "2026-11-29T01:14:50.035Z",
-  "remoteok": "2026-11-29T01:14:50.035Z",
-  "workingnomads": "2026-11-29T01:14:50.035Z",
-  "weworkremotely": "2026-11-29T01:14:50.035Z",
-  "nodesk": "2026-11-29T01:14:50.035Z",
+  "remoteok": "2026-11-29T04:15:00.271Z",
+  "workingnomads": "2026-11-29T04:15:00.271Z",
+  "weworkremotely": "2026-11-29T04:15:00.271Z",
+  "nodesk": "2026-11-29T04:15:00.271Z",
   "himalayas": "2026-11-29T03:14:54.262Z",
   "jobfound": "2026-10-31T12:50:19.025Z"
  },
@@ -16230,8 +16252,8 @@
   }
  },
  "zb": {},
- "jobicyAt": "2026-11-29T01:14:50.035Z",
- "arbeitnowAt": "2026-11-29T01:14:50.035Z",
+ "jobicyAt": "2026-11-29T04:15:00.271Z",
+ "arbeitnowAt": "2026-11-29T04:15:00.271Z",
  "discovery": {
   "page": 29,
   "totalPages": 29,
