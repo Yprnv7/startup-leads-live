@@ -779,13 +779,11 @@
  "zeroMiss": {},
  "prospeo": {
   "credits": {
-   "2026-10-30": 91,
    "2026-10-31": 41,
    "2026-11-01": 37,
    "2026-11-02": 22
   },
   "mobileCredits": {
-   "2026-10-30": 136,
    "2026-10-31": 56,
    "2026-11-01": 20,
    "2026-11-02": 18,
@@ -4497,6 +4495,10 @@
   "weworkremotely:travoom": {
    "reason": "US headquarters (We Work Remotely)",
    "at": "2026-11-28T20:54:02.656Z"
+  },
+  "remoteok:trm-labs": {
+   "reason": "US headquarters (We Work Remotely)",
+   "at": "2026-11-29T01:18:54.990Z"
   }
  },
  "wikidata": {
@@ -11709,16 +11711,26 @@
    "at": "2026-11-28T20:54:02.656Z",
    "id": null,
    "us": false
+  },
+  "ABxpert GmbH": {
+   "at": "2026-11-29T01:18:54.990Z",
+   "id": null,
+   "us": false
+  },
+  "Nagarro": {
+   "at": "2026-11-29T01:18:54.990Z",
+   "id": "Q18128427",
+   "us": false
   }
  },
  "othersAt": {
-  "remotive": "2026-11-28T17:53:23.803Z",
-  "remoteok": "2026-11-28T20:54:02.656Z",
-  "workingnomads": "2026-11-28T20:54:02.656Z",
-  "weworkremotely": "2026-11-28T20:54:02.656Z",
-  "nodesk": "2026-11-28T20:54:02.656Z",
+  "remotive": "2026-11-29T01:18:54.990Z",
+  "remoteok": "2026-11-29T01:18:54.990Z",
+  "workingnomads": "2026-11-29T01:18:54.990Z",
+  "weworkremotely": "2026-11-29T01:18:54.990Z",
+  "nodesk": "2026-11-29T01:18:54.990Z",
   "jobfound": "2026-10-31T12:51:16.268Z"
  },
- "jobicyAt": "2026-11-28T20:54:02.656Z",
- "arbeitnowAt": "2026-11-28T20:54:02.656Z"
+ "jobicyAt": "2026-11-29T01:18:54.990Z",
+ "arbeitnowAt": "2026-11-29T01:18:54.990Z"
 }
