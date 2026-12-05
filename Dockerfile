@@ -1,4 +1,4 @@
-FROM node:20-alpine AS base
+FROM node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 AS base
 
 WORKDIR /app
 
@@ -11,6 +11,9 @@ COPY . .
 
 # Run data integrity validation tests inside build
 RUN python3 tests/test_site_integrity.py && python3 tests/test_rti_data.py
+
+RUN chown -R node:node /app
+USER node
 
 EXPOSE 3000
 

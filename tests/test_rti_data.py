@@ -130,3 +130,15 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+import unittest as _unittest
+
+
+class TestRtiDataIntegrity(_unittest.TestCase):
+    def test_rti_data_integrity(self) -> None:
+        try:
+            main()
+        except SystemExit as exc:
+            if exc.code not in (None, 0):
+                self.fail(f"RTI integrity checks failed with exit code {exc.code}")

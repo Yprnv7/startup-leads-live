@@ -15,7 +15,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { placesOf, remotePlaces, regionsOf, isFocusPlaces, inScopePlaces, remoteLabel, REGION_OF, SCOPE_REGIONS, INDIA_RE } from './markets.mjs';
+import { placesOf, remotePlaces, regionsOf, isFocusPlaces, inScopePlaces, remoteLabel, REGION_OF, SCOPE_REGIONS, INDIA_RE, WIDE } from './markets.mjs';
+import { sanitizeDb } from './sanitize.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const LEADS_FILE = path.join(ROOT, 'data/leads.json');
@@ -1117,6 +1118,7 @@ db.meta = {
   },
 };
 
+sanitizeDb(db, { validRegions: SCOPE_REGIONS, regionOf: REGION_OF, wide: WIDE, isTech: isTechRole, indiaRe: INDIA_RE, allowGlobalRegion: true });
 await fs.mkdir(path.dirname(LEADS_FILE), { recursive: true });
 await fs.writeFile(LEADS_FILE, JSON.stringify(db));
 await fs.writeFile(STATE_FILE, JSON.stringify(state, null, 1));

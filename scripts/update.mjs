@@ -14,6 +14,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { placesOf, remotePlaces, regionsOf, isFocusPlaces, REGION_OF, INDIA_RE, WIDE, SCOPE_COUNTRIES, scopeCountries, countryLabel } from './markets.mjs';
 import { teamOf, normLinkedIn } from './people.mjs';
+import { sanitizeDb } from './rti/sanitize.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LEADS_FILE = path.join(ROOT, 'data/internships.json');
@@ -1247,6 +1248,7 @@ db.meta = {
   },
 };
 
+sanitizeDb(db, { validCountries: SCOPE_COUNTRIES, regionOf: REGION_OF, indiaRe: INDIA_RE, allowGlobalRegion: false });
 await fs.mkdir(path.dirname(LEADS_FILE), { recursive: true });
 await fs.writeFile(LEADS_FILE, JSON.stringify(db));
 await fs.writeFile(STATE_FILE, JSON.stringify(state, null, 1));

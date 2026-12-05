@@ -1,4 +1,4 @@
-# Startup Leads Live — Interview Defense Guide
+# Startup Leads Live: Interview Defense Guide
 
 ## 1. The 30-Second Elevator Pitch
 "I built **Startup Leads Live** to solve a real problem I faced firsthand: the signal-to-noise crisis in tech job hunting. Most job boards are cluttered with stale postings, third-party recruiter spam, and generic `careers@` black holes.
@@ -37,7 +37,7 @@ It currently monitors **250 verified startups**, tracks **607 live engineering r
 
 ## 3. Legal & Privacy Compliance (GDPR & DPDP Act 2023)
 
-### A. GDPR Article 6(1)(f) — Legitimate Interests
+### A. GDPR Article 6(1)(f): Legitimate Interests
 - Processing is restricted to professional individuals acting in their corporate capacity (Founders, CTOs, Talent Leads) who reasonably anticipate professional employment inquiries regarding active public vacancies published by their employers.
 
 ### B. India DPDP Act 2023

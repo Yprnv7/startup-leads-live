@@ -20,13 +20,13 @@ To maintain compliance and protect individual privacy, **Startup Leads Live adhe
 
 ## 2. Lawful Basis for Processing
 
-### A. GDPR Article 6(1)(f) — Legitimate Interests (EU / UK / International)
+### A. GDPR Article 6(1)(f): Legitimate Interests (EU / UK / International)
 Processing of professional contact data is conducted under **Article 6(1)(f) of the GDPR**, based on the legitimate interest of:
 1. Facilitating direct professional employment outreach between qualified candidates and actively hiring organizations.
 2. Market transparency for remote tech talent across Ireland, the UK, Germany, and Europe.
 3. Necessity and Proportionality: Processing is restricted to professional individuals acting in their corporate capacity (e.g., Founders, CTOs, Heads of Talent Acquisition) who reasonably expect inquiries regarding active employment postings published by their organizations.
 
-### B. India DPDP Act 2023 — Specified Purpose & Public Disclosures
+### B. India DPDP Act 2023: Specified Purpose & Public Disclosures
 Under the **Digital Personal Data Protection Act, 2023**:
 1. Information processed comprises publicly available corporate disclosures made voluntarily by data principals or their authorized employers on public job boards, company careers portals, and public business registers.
 2. Data is processed solely for the specified purpose of recruitment matching and professional networking.

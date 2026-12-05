@@ -14,7 +14,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { isFocusPlaces } from './markets.mjs';
+import { isFocusPlaces, SCOPE_REGIONS, REGION_OF, INDIA_RE, WIDE } from './markets.mjs';
+import { sanitizeDb } from './sanitize.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const LEADS_FILE = path.join(ROOT, 'data/leads.json');
@@ -471,6 +472,7 @@ db.meta.lastContactsAt = NOW;
 // Keep only 30 days of the credit ledger.
 for (const ledger of [state.prospeo.credits, state.prospeo.mobileCredits || {}]) for (const d of Object.keys(ledger)) if (Date.now() - Date.parse(d) > 30 * DAY) delete ledger[d];
 
+sanitizeDb(db, { validRegions: SCOPE_REGIONS, regionOf: REGION_OF, wide: WIDE, indiaRe: INDIA_RE, allowGlobalRegion: true });
 await fs.writeFile(LEADS_FILE, JSON.stringify(db));
 await fs.writeFile(STATE_FILE, JSON.stringify(state, null, 1));
 // Tiny file the open dashboards poll, so they only re-download leads.json when it changed.

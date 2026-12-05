@@ -18,8 +18,9 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import dns from 'node:dns/promises';
-import { isFocusPlaces, SCOPE_COUNTRIES } from './markets.mjs';
+import { isFocusPlaces, SCOPE_COUNTRIES, REGION_OF, INDIA_RE } from './markets.mjs';
 import { teamOf, isTalentMailbox, normLinkedIn } from './people.mjs';
+import { sanitizeDb } from './rti/sanitize.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LEADS_FILE = path.join(ROOT, 'data/internships.json');
@@ -652,6 +653,7 @@ db.meta.lastContactsAt = NOW;
 // Keep only 30 days of the credit ledger.
 for (const ledger of [state.prospeo.credits, state.prospeo.mobileCredits || {}, state.prospeo.companyCredits || {}, state.zbCredits || {}]) for (const d of Object.keys(ledger)) if (Date.now() - Date.parse(d) > 30 * DAY) delete ledger[d];
 
+sanitizeDb(db, { validCountries: SCOPE_COUNTRIES, regionOf: REGION_OF, indiaRe: INDIA_RE, allowGlobalRegion: false });
 await fs.writeFile(LEADS_FILE, JSON.stringify(db));
 await fs.writeFile(STATE_FILE, JSON.stringify(state, null, 1));
 // Tiny file the open dashboards poll, so they only re-download leads.json when it changed.

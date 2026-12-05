@@ -152,5 +152,17 @@ def main():
     print("All integrity checks passed.")
 
 
+import unittest as _unittest
+
+
+class TestSiteIntegrity(_unittest.TestCase):
+    def test_site_integrity(self) -> None:
+        try:
+            main()
+        except SystemExit as exc:
+            if exc.code not in (None, 0):
+                self.fail(f"Site integrity checks failed with exit code {exc.code}")
+
+
 if __name__ == "__main__":
     main()
