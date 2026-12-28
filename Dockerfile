@@ -5,7 +5,6 @@ WORKDIR /app
 RUN apk add --no-cache python3 py3-pip
 
 COPY package.json ./
-RUN npm install -g serve
 
 COPY . .
 
@@ -20,4 +19,4 @@ EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=5s --retries=3 \
   CMD wget --no-verbose --tries=1 --spider http://localhost:3000/ || exit 1
 
-CMD ["serve", "-l", "3000", "-s", "."]
+CMD ["python3", "-m", "http.server", "3000", "--bind", "0.0.0.0"]
